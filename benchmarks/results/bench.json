@@ -1,0 +1,85 @@
+{
+  "iterations": 200,
+  "payload_bytes": 4096,
+  "rows": [
+    {
+      "kind": "kem",
+      "name": "X25519+ML-KEM-768",
+      "keygen_ms": 0.124,
+      "op1_ms": 0.095,
+      "op2_ms": 0.157,
+      "public_key_bytes": 1216,
+      "output_bytes": 1120
+    },
+    {
+      "kind": "kem",
+      "name": "X25519+ML-KEM-1024",
+      "keygen_ms": 0.167,
+      "op1_ms": 0.11,
+      "op2_ms": 0.194,
+      "public_key_bytes": 1600,
+      "output_bytes": 1600
+    },
+    {
+      "kind": "envelope",
+      "name": "X25519+ML-KEM-768/HKDF-SHA256/AES-256-GCM",
+      "keygen_ms": null,
+      "op1_ms": 0.122,
+      "op2_ms": 0.176,
+      "public_key_bytes": 1216,
+      "output_bytes": 1267
+    },
+    {
+      "kind": "envelope",
+      "name": "X25519+ML-KEM-1024/HKDF-SHA256/AES-256-GCM",
+      "keygen_ms": null,
+      "op1_ms": 0.136,
+      "op2_ms": 0.213,
+      "public_key_bytes": 1600,
+      "output_bytes": 1747
+    },
+    {
+      "kind": "signature",
+      "name": "general: Ed25519+ML-DSA-65",
+      "keygen_ms": 0.158,
+      "op1_ms": 0.504,
+      "op2_ms": 0.169,
+      "public_key_bytes": 1996,
+      "output_bytes": 3385
+    },
+    {
+      "kind": "signature",
+      "name": "constrained: Ed25519+ML-DSA-44",
+      "keygen_ms": 0.099,
+      "op1_ms": 0.335,
+      "op2_ms": 0.136,
+      "public_key_bytes": 1356,
+      "output_bytes": 2496
+    },
+    {
+      "kind": "signature",
+      "name": "high-assurance: Ed25519+ML-DSA-87+SLH-DSA-SHAKE-128f",
+      "keygen_ms": 13.841,
+      "op1_ms": 168.029,
+      "op2_ms": 10.115,
+      "public_key_bytes": 2672,
+      "output_bytes": 21795
+    },
+    {
+      "kind": "signature",
+      "name": "pq-only: ML-DSA-65",
+      "keygen_ms": 0.129,
+      "op1_ms": 0.399,
+      "op2_ms": 0.101,
+      "public_key_bytes": 1960,
+      "output_bytes": 3317
+    }
+  ],
+  "environment": {
+    "machine": "arm64",
+    "system": "Darwin 25.5.0",
+    "processor": "arm",
+    "python": "3.9.6",
+    "cryptography": "51.0.1"
+  }
+}
