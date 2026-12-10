@@ -1,0 +1,8 @@
+Copyright (c) 2026 Mangaba AI (Dheiver Santos). All rights reserved.
+
+This software and its documentation are the intellectual property of Mangaba AI.
+No part of it may be copied, modified, distributed, sublicensed or used
+commercially without prior written permission from Mangaba AI.
+
+Third-party components keep their own licenses: pyca/cryptography
+(Apache-2.0 OR BSD-3-Clause) and slh-dsa (MIT), installed as dependencies.
