@@ -92,6 +92,8 @@ CLI 1. Details in `benchmarks/results/tests_summary.json`.
 Health and government lag behind finance, yet they hold the data with the longest
 confidentiality lifetime.
 
+Open data (TLS survey, benchmark, market tests): [huggingface.co/datasets/mangaba-ai/pqc-market-readiness](https://huggingface.co/datasets/mangaba-ai/pqc-market-readiness).
+
 ## Security notes
 
 * Reference implementation on top of pyca/cryptography (OpenSSL). It is not a FIPS 140-3
