@@ -1,0 +1,25 @@
+# Local evaluation: mangaba-pqc API + HashiCorp Vault (dev mode) as key wrapper.
+# Production: run Vault in HA/HSM mode and terminate TLS with hybrid PQ (see docs/INTEGRATION.md).
+services:
+  vault:
+    image: hashicorp/vault:1.18
+    command: server -dev -dev-root-token-id=dev-only-token
+    cap_add: [IPC_LOCK]
+    ports: ["8200:8200"]
+  vault-init:
+    image: hashicorp/vault:1.18
+    depends_on: [vault]
+    environment: { VAULT_ADDR: "http://vault:8200", VAULT_TOKEN: "dev-only-token" }
+    entrypoint: ["sh", "-c", "sleep 3; vault secrets enable transit || true; vault write -f transit/keys/mangaba-pqc type=aes256-gcm96"]
+  mpqc:
+    build: ..
+    depends_on: [vault-init]
+    environment:
+      MPQC_VAULT_ADDR: "http://vault:8200"
+      MPQC_VAULT_TOKEN: "dev-only-token"
+      MPQC_VAULT_KEY: "mangaba-pqc"
+      MPQC_API_KEYS: "change-me-to-a-long-random-api-key-0001"
+    ports: ["8443:8443"]
+    volumes: ["mpqc-data:/data"]
+volumes:
+  mpqc-data: {}
