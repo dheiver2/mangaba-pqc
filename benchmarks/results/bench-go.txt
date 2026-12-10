@@ -1,0 +1,23 @@
+cpu: Apple M5
+BenchmarkSealXWing-10          	   16386	    146174 ns/op	   31608 B/op	      98 allocs/op
+BenchmarkOpenXWing-10          	   12388	    193733 ns/op	   27168 B/op	      99 allocs/op
+BenchmarkSealP384x1024-10      	    3771	    635296 ns/op	   43232 B/op	     113 allocs/op
+BenchmarkOpenP384x1024-10      	    3385	    708573 ns/op	   40760 B/op	     115 allocs/op
+BenchmarkSealP256x768-10       	   19142	    125345 ns/op	   32952 B/op	     104 allocs/op
+BenchmarkOpenP256x768-10       	   13809	    173636 ns/op	   27776 B/op	     106 allocs/op
+BenchmarkKeyGenXWing-10        	   25027	     95809 ns/op
+BenchmarkKeyGenP384x1024-10    	   10000	    210254 ns/op
+cpu: Apple M5
+BenchmarkGeneralKeyGen-10          	    8599	    237861 ns/op
+BenchmarkGeneralSign-10            	    2852	    794083 ns/op
+BenchmarkGeneralVerify-10          	   12088	    198464 ns/op
+BenchmarkConstrainedSign-10        	    4122	    509858 ns/op
+BenchmarkConstrainedVerify-10      	   16672	    143943 ns/op
+BenchmarkHighAssuranceSign-10      	      45	  52121169 ns/op
+BenchmarkHighAssuranceVerify-10    	     735	   3262595 ns/op
+BenchmarkPQOnlySign-10             	    2834	    753543 ns/op
+cpu: Apple M5
+BenchmarkSignAndVerifyPayment-10    	    2308	   1010490 ns/op
+BenchmarkSealXWingParallel-10    	   80188	     35828 ns/op
+BenchmarkGeneralSignParallel-10      	   13470	    202514 ns/op
+BenchmarkGeneralVerifyParallel-10    	   63181	     33730 ns/op

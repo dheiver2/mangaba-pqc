@@ -1,395 +1,472 @@
 {
   "date": "2026-12-10",
-  "client_groups": [
-    "X25519MLKEM768",
-    "SecP256r1MLKEM768",
-    "SecP384r1MLKEM1024",
-    "X25519"
-  ],
+  "tool": "mpqc tls-check (Go crypto/tls)",
   "by_sector": {
     "finance": {
       "reachable": 14,
-      "hybrid_pq": 13,
-      "share": 0.929
+      "hybrid_pq": 13
     },
     "government": {
       "reachable": 7,
-      "hybrid_pq": 4,
-      "share": 0.571
+      "hybrid_pq": 4
     },
     "health": {
       "reachable": 5,
-      "hybrid_pq": 3,
-      "share": 0.6
+      "hybrid_pq": 3
     },
     "telecom": {
       "reachable": 5,
-      "hybrid_pq": 4,
-      "share": 0.8
+      "hybrid_pq": 4
     },
     "retail": {
       "reachable": 5,
-      "hybrid_pq": 4,
-      "share": 0.8
+      "hybrid_pq": 4
     },
     "cloud": {
       "reachable": 8,
-      "hybrid_pq": 7,
-      "share": 0.875
+      "hybrid_pq": 7
     }
   },
   "rows": [
     {
-      "sector": "finance",
       "host": "www.itau.com.br",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "ECDSA-P-256",
+      "certificate_expires": "2027-03-04",
+      "sector": "finance"
     },
     {
-      "sector": "finance",
       "host": "www.bb.com.br",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "RSA-2048",
+      "certificate_expires": "2027-02-12",
+      "sector": "finance"
     },
     {
-      "sector": "finance",
       "host": "banco.bradesco",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "RSA-2048",
+      "certificate_expires": "2027-03-10",
+      "sector": "finance"
     },
     {
-      "sector": "finance",
       "host": "www.santander.com.br",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "ECDSA-P-256",
+      "certificate_expires": "2027-01-26",
+      "sector": "finance"
     },
     {
-      "sector": "finance",
       "host": "www.caixa.gov.br",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "RSA-2048",
+      "certificate_expires": "2027-05-08",
+      "sector": "finance"
     },
     {
-      "sector": "finance",
       "host": "nubank.com.br",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "RSA-2048",
+      "certificate_expires": "2027-06-20",
+      "sector": "finance"
     },
     {
-      "sector": "finance",
       "host": "inter.co",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "RSA-2048",
+      "certificate_expires": "2027-04-27",
+      "sector": "finance"
     },
     {
-      "sector": "finance",
       "host": "www.bcb.gov.br",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "RSA-2048",
+      "certificate_expires": "2027-06-04",
+      "sector": "finance"
     },
     {
-      "sector": "finance",
       "host": "www.b3.com.br",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "ECDSA-P-256",
+      "certificate_expires": "2027-03-05",
+      "sector": "finance"
     },
     {
-      "sector": "finance",
       "host": "www.mercadopago.com.br",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "RSA-2048",
+      "certificate_expires": "2027-04-11",
+      "sector": "finance"
     },
     {
-      "sector": "finance",
       "host": "www.paypal.com",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "RSA-2048",
+      "certificate_expires": "2027-03-14",
+      "sector": "finance"
     },
     {
-      "sector": "finance",
       "host": "stripe.com",
-      "tls": "TLSv1.3",
-      "group": "X25519",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519",
       "hybrid_pq": false,
-      "reachable": true
+      "certificate_key": "ECDSA-P-256",
+      "certificate_expires": "2027-05-09",
+      "sector": "finance"
     },
     {
-      "sector": "finance",
       "host": "www.visa.com",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "ECDSA-P-256",
+      "certificate_expires": "2027-04-05",
+      "sector": "finance"
     },
     {
-      "sector": "finance",
       "host": "www.mastercard.com",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "RSA-2048",
+      "certificate_expires": "2027-06-03",
+      "sector": "finance"
     },
     {
-      "sector": "government",
       "host": "www.gov.br",
-      "tls": "TLSv1.3",
-      "group": "X25519",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519",
       "hybrid_pq": false,
-      "reachable": true
+      "certificate_key": "RSA-2048",
+      "certificate_expires": "2027-01-17",
+      "sector": "government"
     },
     {
-      "sector": "government",
       "host": "www.serpro.gov.br",
-      "tls": "TLSv1.3",
-      "group": "X25519",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519",
       "hybrid_pq": false,
-      "reachable": true
+      "certificate_key": "RSA-2048",
+      "certificate_expires": "2027-06-18",
+      "sector": "government"
     },
     {
-      "sector": "government",
       "host": "www.tse.jus.br",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "ECDSA-P-256",
+      "certificate_expires": "2027-05-12",
+      "sector": "government"
     },
     {
-      "sector": "government",
       "host": "www.stf.jus.br",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "RSA-2048",
+      "certificate_expires": "2027-04-11",
+      "sector": "government"
     },
     {
-      "sector": "government",
       "host": "www.camara.leg.br",
-      "tls": "TLSv1.3",
-      "group": "X25519",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519",
       "hybrid_pq": false,
-      "reachable": true
+      "certificate_key": "RSA-4096",
+      "certificate_expires": "2027-02-21",
+      "sector": "government"
     },
     {
-      "sector": "government",
       "host": "www.irs.gov",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "RSA-2048",
+      "certificate_expires": "2027-01-11",
+      "sector": "government"
     },
     {
-      "sector": "government",
       "host": "www.gov.uk",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "RSA-2048",
+      "certificate_expires": "2026-12-28",
+      "sector": "government"
     },
     {
-      "sector": "health",
       "host": "www.unimed.coop.br",
-      "tls": "TLSv1.2",
-      "group": "X25519",
+      "port": 443,
+      "tls_version": "TLS 1.2",
+      "key_exchange_group": "CurveP256",
       "hybrid_pq": false,
-      "reachable": true
+      "certificate_key": "RSA-2048",
+      "certificate_expires": "2027-02-18",
+      "sector": "health"
     },
     {
-      "sector": "health",
       "host": "www.einstein.br",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "RSA-2048",
+      "certificate_expires": "2027-01-04",
+      "sector": "health"
     },
     {
-      "sector": "health",
       "host": "www.hapvida.com.br",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "ECDSA-P-256",
+      "certificate_expires": "2027-01-13",
+      "sector": "health"
     },
     {
-      "sector": "health",
       "host": "www.fleury.com.br",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "RSA-2048",
+      "certificate_expires": "2027-03-14",
+      "sector": "health"
     },
     {
-      "sector": "health",
       "host": "www.dasa.com.br",
-      "tls": "TLSv1.2",
-      "group": "X25519",
+      "port": 443,
+      "tls_version": "TLS 1.2",
+      "key_exchange_group": "CurveP256",
       "hybrid_pq": false,
-      "reachable": true
+      "certificate_key": "RSA-2048",
+      "certificate_expires": "2027-04-04",
+      "sector": "health"
     },
     {
-      "sector": "telecom",
       "host": "www.vivo.com.br",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "RSA-2048",
+      "certificate_expires": "2027-04-18",
+      "sector": "telecom"
     },
     {
-      "sector": "telecom",
       "host": "www.claro.com.br",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "RSA-2048",
+      "certificate_expires": "2027-06-01",
+      "sector": "telecom"
     },
     {
-      "sector": "telecom",
       "host": "www.tim.com.br",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "RSA-2048",
+      "certificate_expires": "2027-06-10",
+      "sector": "telecom"
     },
     {
-      "sector": "telecom",
       "host": "www.oi.com.br",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "RSA-2048",
+      "certificate_expires": "2027-01-22",
+      "sector": "telecom"
     },
     {
-      "sector": "telecom",
       "host": "www.algar.com.br",
-      "tls": "TLSv1.2",
-      "group": "DH",
+      "port": 443,
+      "tls_version": "TLS 1.2",
+      "key_exchange_group": "CurveP256",
       "hybrid_pq": false,
-      "reachable": true
+      "certificate_key": "RSA-2048",
+      "certificate_expires": "2027-05-12",
+      "sector": "telecom"
     },
     {
-      "sector": "retail",
       "host": "www.mercadolivre.com.br",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "RSA-2048",
+      "certificate_expires": "2027-03-22",
+      "sector": "retail"
     },
     {
-      "sector": "retail",
       "host": "www.magazineluiza.com.br",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "ECDSA-P-256",
+      "certificate_expires": "2026-12-30",
+      "sector": "retail"
     },
     {
-      "sector": "retail",
       "host": "www.americanas.com.br",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "RSA-2048",
+      "certificate_expires": "2027-01-14",
+      "sector": "retail"
     },
     {
-      "sector": "retail",
       "host": "www.amazon.com.br",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "RSA-2048",
+      "certificate_expires": "2027-05-17",
+      "sector": "retail"
     },
     {
-      "sector": "retail",
       "host": "www.shopee.com.br",
-      "tls": "TLSv1.3",
-      "group": "X25519",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519",
       "hybrid_pq": false,
-      "reachable": true
+      "certificate_key": "RSA-2048",
+      "certificate_expires": "2027-04-08",
+      "sector": "retail"
     },
     {
-      "sector": "cloud",
       "host": "cloudflare.com",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "ECDSA-P-256",
+      "certificate_expires": "2027-02-01",
+      "sector": "cloud"
     },
     {
-      "sector": "cloud",
       "host": "www.google.com",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "ECDSA-P-256",
+      "certificate_expires": "2027-01-26",
+      "sector": "cloud"
     },
     {
-      "sector": "cloud",
       "host": "aws.amazon.com",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "RSA-2048",
+      "certificate_expires": "2027-03-04",
+      "sector": "cloud"
     },
     {
-      "sector": "cloud",
       "host": "azure.microsoft.com",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "RSA-2048",
+      "certificate_expires": "2027-04-02",
+      "sector": "cloud"
     },
     {
-      "sector": "cloud",
       "host": "github.com",
-      "tls": "TLSv1.3",
-      "group": "X25519",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519",
       "hybrid_pq": false,
-      "reachable": true
+      "certificate_key": "ECDSA-P-256",
+      "certificate_expires": "2027-01-27",
+      "sector": "cloud"
     },
     {
-      "sector": "cloud",
       "host": "www.apple.com",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "RSA-2048",
+      "certificate_expires": "2027-05-13",
+      "sector": "cloud"
     },
     {
-      "sector": "cloud",
       "host": "www.facebook.com",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "ECDSA-P-256",
+      "certificate_expires": "2026-12-17",
+      "sector": "cloud"
     },
     {
-      "sector": "cloud",
       "host": "huggingface.co",
-      "tls": "TLSv1.3",
-      "group": "X25519MLKEM768",
+      "port": 443,
+      "tls_version": "TLS 1.3",
+      "key_exchange_group": "X25519MLKEM768",
       "hybrid_pq": true,
-      "reachable": true
+      "certificate_key": "RSA-2048",
+      "certificate_expires": "2027-02-27",
+      "sector": "cloud"
     }
   ]
 }

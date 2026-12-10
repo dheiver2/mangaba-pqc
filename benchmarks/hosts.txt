@@ -1,0 +1,50 @@
+# finance
+www.itau.com.br
+www.bb.com.br
+banco.bradesco
+www.santander.com.br
+www.caixa.gov.br
+nubank.com.br
+inter.co
+www.bcb.gov.br
+www.b3.com.br
+www.mercadopago.com.br
+www.paypal.com
+stripe.com
+www.visa.com
+www.mastercard.com
+# government
+www.gov.br
+www.serpro.gov.br
+www.tse.jus.br
+www.stf.jus.br
+www.camara.leg.br
+www.irs.gov
+www.gov.uk
+# health
+www.unimed.coop.br
+www.einstein.br
+www.hapvida.com.br
+www.fleury.com.br
+www.dasa.com.br
+# telecom
+www.vivo.com.br
+www.claro.com.br
+www.tim.com.br
+www.oi.com.br
+www.algar.com.br
+# retail
+www.mercadolivre.com.br
+www.magazineluiza.com.br
+www.americanas.com.br
+www.amazon.com.br
+www.shopee.com.br
+# cloud
+cloudflare.com
+www.google.com
+aws.amazon.com
+azure.microsoft.com
+github.com
+www.apple.com
+www.facebook.com
+huggingface.co

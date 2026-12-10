@@ -1,0 +1,45 @@
+name: ci
+on:
+  push: { branches: [main] }
+  pull_request:
+permissions:
+  contents: read
+  security-events: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with: { go-version: "1.27" }
+      - run: go vet ./...
+      - run: test -z "$(gofmt -l .)"
+      - name: Tests with race detector (OpenSSL interop test needs openssl >= 3.5, skipped otherwise)
+        run: go test -race ./...
+        env: { MPQC_OFFLINE: "1" }
+      - name: Tests in FIPS 140-3 mode
+        run: GOFIPS140=v1.26.0 GODEBUG=fips140=on go test ./...
+        env: { MPQC_OFFLINE: "1" }
+      - name: Fuzz (short)
+        run: |
+          go test -run '^$' -fuzz '^FuzzOpen$' -fuzztime 30s ./pkg/envelope
+          go test -run '^$' -fuzz '^FuzzVerify$' -fuzztime 30s ./pkg/sign
+          go test -run '^$' -fuzz '^FuzzUnpack$' -fuzztime 30s ./pkg/wire
+      - name: govulncheck
+        run: go run golang.org/x/vuln/cmd/govulncheck@latest ./...
+      - name: Self-scan (SARIF)
+        run: go run ./cmd/mpqc scan --format sarif --out mpqc.sarif .
+      - uses: github/codeql-action/upload-sarif@v3
+        with: { sarif_file: mpqc.sarif }
+  build:
+    needs: test
+    runs-on: ubuntu-latest
+    strategy:
+      matrix: { goos: [linux, darwin, windows], goarch: [amd64, arm64] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with: { go-version: "1.27" }
+      - run: CGO_ENABLED=0 GOOS=${{ matrix.goos }} GOARCH=${{ matrix.goarch }} GOFIPS140=v1.26.0 go build -trimpath -o dist/mpqc-${{ matrix.goos }}-${{ matrix.goarch }} ./cmd/mpqc
+      - uses: actions/upload-artifact@v4
+        with: { name: mpqc-${{ matrix.goos }}-${{ matrix.goarch }}, path: dist/ }

@@ -1,0 +1,134 @@
+openapi: 3.1.0
+info:
+  title: Mangaba PQC API
+  version: 1.0.0
+  description: >
+    Hybrid post-quantum cryptography as a service: HPKE hybrid encryption
+    (ML-KEM + X25519/P-256/P-384), composite signatures (Ed25519 + ML-DSA [+ SLH-DSA]),
+    and hybrid TLS checks. Binary fields are base64 strings. Private keys never leave
+    the server keystore. Generate clients for Java, .NET, Node, Python and others with
+    any OpenAPI generator.
+  license: { name: Proprietary - Mangaba AI }
+servers: [{ url: https://pqc.example.com }]
+security: [{ bearer: [] }]
+components:
+  securitySchemes:
+    bearer: { type: http, scheme: bearer }
+  schemas:
+    Error: { type: object, properties: { error: { type: string } } }
+    Key:
+      type: object
+      properties:
+        kid: { type: string }
+        kind: { type: string, enum: [kem, sig] }
+        suite: { type: integer, description: "1 X-Wing, 2 ML-KEM-1024+P-384, 3 ML-KEM-768+P-256" }
+        profile: { type: string, enum: [general, constrained, high-assurance, pq-only] }
+        algorithm: { type: string }
+        public: { type: string, format: byte }
+        created: { type: string, format: date-time }
+paths:
+  /v1/health:
+    get:
+      security: []
+      summary: Liveness, version and FIPS 140-3 status
+      responses: { "200": { description: OK } }
+  /v1/suites:
+    get:
+      summary: Suites, policy state and signature profiles
+      responses: { "200": { description: OK } }
+  /v1/recommend/{sector}:
+    get:
+      summary: Recommended suite and profile for a market sector
+      parameters: [{ name: sector, in: path, required: true, schema: { type: string, enum: [finance, health, government, iot, cloud, telecom] } }]
+      responses: { "200": { description: OK }, "404": { description: Unknown sector } }
+  /v1/keys:
+    get:
+      summary: List key ids
+      responses: { "200": { description: OK } }
+    post:
+      summary: Generate a key in the keystore
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [kid, kind]
+              properties:
+                kid: { type: string, pattern: "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$" }
+                kind: { type: string, enum: [kem, sig] }
+                suite: { type: integer }
+                profile: { type: string }
+      responses:
+        "201": { description: Created, content: { application/json: { schema: { $ref: "#/components/schemas/Key" } } } }
+        "400": { description: Invalid, content: { application/json: { schema: { $ref: "#/components/schemas/Error" } } } }
+  /v1/keys/{kid}:
+    get:
+      summary: Public key and metadata
+      parameters: [{ name: kid, in: path, required: true, schema: { type: string } }]
+      responses: { "200": { description: OK }, "404": { description: Not found } }
+  /v1/encrypt:
+    post:
+      summary: Encrypt for one or more KEM keys (same suite)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [recipients, plaintext]
+              properties:
+                recipients: { type: array, items: { type: string } }
+                plaintext: { type: string, format: byte }
+                aad: { type: string, format: byte, description: "Bound to the ciphertext, not encrypted" }
+      responses: { "200": { description: "{ciphertext, suite}" }, "400": { description: Invalid } }
+  /v1/decrypt:
+    post:
+      summary: Decrypt with a KEM key
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [kid, ciphertext]
+              properties:
+                kid: { type: string }
+                ciphertext: { type: string, format: byte }
+                aad: { type: string, format: byte }
+      responses: { "200": { description: "{plaintext}" }, "404": { description: Key not available }, "422": { description: Cannot decrypt } }
+  /v1/sign:
+    post:
+      summary: Composite signature
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { type: object, required: [kid, message], properties: { kid: { type: string }, message: { type: string, format: byte } } }
+      responses: { "200": { description: "{signature, algorithm, profile}" } }
+  /v1/verify:
+    post:
+      summary: Verify by key id, or by public key + profile
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [message, signature]
+              properties:
+                kid: { type: string }
+                public: { type: string, format: byte }
+                profile: { type: string }
+                message: { type: string, format: byte }
+                signature: { type: string, format: byte }
+      responses: { "200": { description: "{valid, algorithm}" } }
+  /v1/tls/check:
+    post:
+      summary: Does a public endpoint negotiate hybrid PQ TLS? (private addresses refused)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { type: object, required: [host], properties: { host: { type: string }, port: { type: integer, default: 443 } } }
+      responses: { "200": { description: Result } }
