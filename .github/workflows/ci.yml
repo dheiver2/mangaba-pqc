@@ -25,6 +25,7 @@ jobs:
           go test -run '^$' -fuzz '^FuzzOpen$' -fuzztime 30s ./pkg/envelope
           go test -run '^$' -fuzz '^FuzzVerify$' -fuzztime 30s ./pkg/sign
           go test -run '^$' -fuzz '^FuzzUnpack$' -fuzztime 30s ./pkg/wire
+          go test -run '^$' -fuzz '^FuzzCanonical$' -fuzztime 30s ./pkg/wire
       - name: govulncheck
         run: go run golang.org/x/vuln/cmd/govulncheck@latest ./...
       - name: Self-scan (SARIF)

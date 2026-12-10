@@ -12,6 +12,7 @@ fuzz:
 	go test -run '^$$' -fuzz '^FuzzOpen$$' -fuzztime 60s ./pkg/envelope
 	go test -run '^$$' -fuzz '^FuzzVerify$$' -fuzztime 60s ./pkg/sign
 	go test -run '^$$' -fuzz '^FuzzUnpack$$' -fuzztime 60s ./pkg/wire
+	go test -run '^$$' -fuzz '^FuzzCanonical$$' -fuzztime 60s ./pkg/wire
 vuln:
 	go run golang.org/x/vuln/cmd/govulncheck@latest ./...
 bench:
