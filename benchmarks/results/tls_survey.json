@@ -1,0 +1,395 @@
+{
+  "date": "2026-12-10",
+  "client_groups": [
+    "X25519MLKEM768",
+    "SecP256r1MLKEM768",
+    "SecP384r1MLKEM1024",
+    "X25519"
+  ],
+  "by_sector": {
+    "finance": {
+      "reachable": 14,
+      "hybrid_pq": 13,
+      "share": 0.929
+    },
+    "government": {
+      "reachable": 7,
+      "hybrid_pq": 4,
+      "share": 0.571
+    },
+    "health": {
+      "reachable": 5,
+      "hybrid_pq": 3,
+      "share": 0.6
+    },
+    "telecom": {
+      "reachable": 5,
+      "hybrid_pq": 4,
+      "share": 0.8
+    },
+    "retail": {
+      "reachable": 5,
+      "hybrid_pq": 4,
+      "share": 0.8
+    },
+    "cloud": {
+      "reachable": 8,
+      "hybrid_pq": 7,
+      "share": 0.875
+    }
+  },
+  "rows": [
+    {
+      "sector": "finance",
+      "host": "www.itau.com.br",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "finance",
+      "host": "www.bb.com.br",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "finance",
+      "host": "banco.bradesco",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "finance",
+      "host": "www.santander.com.br",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "finance",
+      "host": "www.caixa.gov.br",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "finance",
+      "host": "nubank.com.br",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "finance",
+      "host": "inter.co",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "finance",
+      "host": "www.bcb.gov.br",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "finance",
+      "host": "www.b3.com.br",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "finance",
+      "host": "www.mercadopago.com.br",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "finance",
+      "host": "www.paypal.com",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "finance",
+      "host": "stripe.com",
+      "tls": "TLSv1.3",
+      "group": "X25519",
+      "hybrid_pq": false,
+      "reachable": true
+    },
+    {
+      "sector": "finance",
+      "host": "www.visa.com",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "finance",
+      "host": "www.mastercard.com",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "government",
+      "host": "www.gov.br",
+      "tls": "TLSv1.3",
+      "group": "X25519",
+      "hybrid_pq": false,
+      "reachable": true
+    },
+    {
+      "sector": "government",
+      "host": "www.serpro.gov.br",
+      "tls": "TLSv1.3",
+      "group": "X25519",
+      "hybrid_pq": false,
+      "reachable": true
+    },
+    {
+      "sector": "government",
+      "host": "www.tse.jus.br",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "government",
+      "host": "www.stf.jus.br",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "government",
+      "host": "www.camara.leg.br",
+      "tls": "TLSv1.3",
+      "group": "X25519",
+      "hybrid_pq": false,
+      "reachable": true
+    },
+    {
+      "sector": "government",
+      "host": "www.irs.gov",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "government",
+      "host": "www.gov.uk",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "health",
+      "host": "www.unimed.coop.br",
+      "tls": "TLSv1.2",
+      "group": "X25519",
+      "hybrid_pq": false,
+      "reachable": true
+    },
+    {
+      "sector": "health",
+      "host": "www.einstein.br",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "health",
+      "host": "www.hapvida.com.br",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "health",
+      "host": "www.fleury.com.br",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "health",
+      "host": "www.dasa.com.br",
+      "tls": "TLSv1.2",
+      "group": "X25519",
+      "hybrid_pq": false,
+      "reachable": true
+    },
+    {
+      "sector": "telecom",
+      "host": "www.vivo.com.br",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "telecom",
+      "host": "www.claro.com.br",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "telecom",
+      "host": "www.tim.com.br",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "telecom",
+      "host": "www.oi.com.br",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "telecom",
+      "host": "www.algar.com.br",
+      "tls": "TLSv1.2",
+      "group": "DH",
+      "hybrid_pq": false,
+      "reachable": true
+    },
+    {
+      "sector": "retail",
+      "host": "www.mercadolivre.com.br",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "retail",
+      "host": "www.magazineluiza.com.br",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "retail",
+      "host": "www.americanas.com.br",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "retail",
+      "host": "www.amazon.com.br",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "retail",
+      "host": "www.shopee.com.br",
+      "tls": "TLSv1.3",
+      "group": "X25519",
+      "hybrid_pq": false,
+      "reachable": true
+    },
+    {
+      "sector": "cloud",
+      "host": "cloudflare.com",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "cloud",
+      "host": "www.google.com",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "cloud",
+      "host": "aws.amazon.com",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "cloud",
+      "host": "azure.microsoft.com",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "cloud",
+      "host": "github.com",
+      "tls": "TLSv1.3",
+      "group": "X25519",
+      "hybrid_pq": false,
+      "reachable": true
+    },
+    {
+      "sector": "cloud",
+      "host": "www.apple.com",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "cloud",
+      "host": "www.facebook.com",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    },
+    {
+      "sector": "cloud",
+      "host": "huggingface.co",
+      "tls": "TLSv1.3",
+      "group": "X25519MLKEM768",
+      "hybrid_pq": true,
+      "reachable": true
+    }
+  ]
+}
