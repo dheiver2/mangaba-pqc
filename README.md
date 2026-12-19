@@ -105,7 +105,8 @@ Open data: [huggingface.co/datasets/mangaba-ai/pqc-market-readiness](https://hug
 - [docs/INTEGRATION.md](docs/INTEGRATION.md): REST from Java, .NET, Node and Python; Vault; Kubernetes; TLS termination
 - [SECURITY.md](SECURITY.md): vulnerability disclosure
 
-## License and intellectual property
+## License
 
-Copyright (c) 2026 Mangaba AI (Dheiver Santos). All rights reserved. See [LICENSE](LICENSE).
+Licensed under the [Apache License, Version 2.0](LICENSE). Copyright 2026 Mangaba AI
+(Dheiver Santos); see [NOTICE](NOTICE).
 Third-party components: Go standard library (BSD-3-Clause) and cloudflare/circl (BSD-3-Clause).

@@ -1,0 +1,8 @@
+mangaba-pqc
+Copyright 2026 Mangaba AI (Dheiver Santos)
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party components keep their own licenses and are used as dependencies:
+the Go standard library (BSD-3-Clause, including the Go Cryptographic Module)
+and github.com/cloudflare/circl (BSD-3-Clause).
