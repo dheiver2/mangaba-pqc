@@ -8,7 +8,7 @@ info:
     and hybrid TLS checks. Binary fields are base64 strings. Private keys never leave
     the server keystore. Generate clients for Java, .NET, Node, Python and others with
     any OpenAPI generator.
-  license: { name: Proprietary - Mangaba AI }
+  license: { name: Apache-2.0, identifier: Apache-2.0 }
 servers: [{ url: https://pqc.example.com }]
 security: [{ bearer: [] }]
 components:
